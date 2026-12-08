@@ -1,0 +1,16 @@
+КАК ПОЛУЧИТЬ APK
+
+Способ 1 (проще всего, без программ): PWABuilder
+1. Выложите все файлы этой папки на любой HTTPS-хостинг (GitHub Pages, Netlify, Cloudflare Pages - бесплатно).
+2. Откройте pwabuilder.com, вставьте ссылку на игру, нажмите Start.
+3. Package for stores -> Android -> Generate. Скачайте .apk и установите на телефон.
+
+Способ 2: прямо из браузера (без APK)
+Откройте игру в Chrome на телефоне -> меню -> "Установить приложение"
+(или кнопка "Установить" в Настройках игры). Работает офлайн.
+
+Способ 3: Capacitor (если есть Android Studio)
+npm i @capacitor/core @capacitor/cli @capacitor/android
+npx cap init Tma com.tla.tma --web-dir=.
+npx cap add android
+npx cap open android   -> Build -> Build APK
